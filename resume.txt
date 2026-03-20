@@ -1,0 +1,70 @@
+PERRY LUO
+San Jose, CA • perry.luo@gmail.com • 408-656-4141 • linkedin.com/in/perryluo
+OBJECTIVE
+A software engineer passionate about building impactful products through clean, scalable code. Seeking challenging
+opportunities to create meaningful solutions while continuously advancing technical expertise in backend systems and
+distributed architectures.
+TECHNICAL SKILLS
+Languages: JavaScript/ES6/TypeScript, Java, Scala
+Technologies: React/Redux, Node.js/Express, Kafka, Redis, AWS (Lambda, DynamoDB, S3, EventBridge, API
+Gateway, Step Functions), PostgreSQL, MongoDB, Docker, Kubernetes, Terraform, GraphQL, REST APIs, Git,
+Jenkins, DataDog, Splunk
+PROFESSIONAL EXPERIENCE
+SENIOR SOFTWARE ENGINEER
+RVO Health – San Francisco, CA 07/2023 – 11/2025
+• Led technical discovery and migration strategy for 5+ critical applications in company-wide decoupling
+initiative to reduce dependencies on parent company systems - analyzing existing system designs and data
+flows to identify integration breakpoints, then architecting replacement solutions leveraging internal technology
+stack
+• Implemented end-to-end microservices migrations including database schema design, RESTful API
+endpoints, new microservices, Docker containerization and image registry management, AWS resource
+provisioning via Terraform (ECR, RDS, S3, Parameter Store), Helm chart configurations for Kubernetes pods
+and CI/CD automation using GitHub Actions workflows
+• Designed and built third-party data integration with webhook endpoint handling HMAC validation and
+asynchronous message queue processing for reliable event ingestion at scale
+• Designed and refactored member registration workflow, implementing data transformation pipelines and
+identity management services to streamline onboarding flow, reducing registration friction while maintaining
+data integrity across multiple systems
+• Developed internal tooling and automation to improve engineering processes, reducing manual effort and
+increasing consistency across development and release workflows
+SOFTWARE ENGINEER
+Rivian – Palo Alto, CA 12/2020 – 10/2022
+• Designed and implemented microservices to support complete software development lifecycle, taking services
+from sandbox to production for Vehicle Services organization
+• Technologies: Node.js, GraphQL, Terraform, DataDog, Serverless Framework, AWS (API Gateway, Lambda,
+Step Functions, DynamoDB, S3, EventBridge)
+• Partnered with Product Managers and cross-functional engineers on end-to-end business workflows, creating
+feature design documents and technical requirements for SAP financial/inventory tracking integration
+• Investigated production bugs and led process improvement initiatives, achieving 20% reduction in client call
+timeouts and improved backend latency through optimized API calls
+• Integrated OneSpan third-party service for customer authorization of vehicle maintenance/repair costs and
+contracts
+• Managed GitLab CI/CD pipelines, Serverless configurations, and Terraform deployments across sandbox,
+development, and production environments
+FULL-STACK SOFTWARE ENGINEER
+Rally Health – San Francisco, CA 03/2019 – 12/2020
+• Developed Rally Challenges website functionality using Scala Play 2.3 framework, implementing routes,
+controllers, service methods, DAO queries, API endpoints, Swagger documentation, and unit tests
+• Revamped internal tool UI using React with Hooks/Context API for state management and RESTful API
+integration, served via Webpack
+• Created build and deploy jobs in Jenkins with Marathon and Docker configurations for multiple microservices
+• Monitored application performance and debugged issues using DataDog and Splunk
+SOFTWARE ENGINEER
+CompareGlobalGroup – Hong Kong, CN 11/2017 – 06/2018
+• Contributed to MoneyHero.com financial comparison platform across 12 countries, leading performance
+optimization efforts and extending content management capabilities for localized business requirements
+BUSINESS DEVELOPMENT MANAGER
+EQwiip Consulting – Shanghai / Hong Kong, CN 07/2015 – 06/2017
+• Developed company's annual strategic plan with key internal stakeholders to support overall business growth
+SENIOR CONSULTANT
+Accenture – San Francisco, CA / Beijing, CN 08/2012 – 03/2015
+• Responsible for costing, pricing and financial deal shaping for large consulting deals, outsourcing deals, and
+strategic investment transactions
+SENIOR FINANCIAL ANALYST
+Pacific Gas & Electric – San Francisco, CA 11/2007 – 07/2012
+• Consolidated and analyzed enterprise financial data with EPS impact, providing strategic insights to support
+senior management in financial decisions
+EDUCATION
+University of California, Davis
+Bachelor of Arts – Economics | Minor – International Relations
+Accelerate Coding School, Hong Kong

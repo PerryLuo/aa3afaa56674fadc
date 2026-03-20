@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+BUGFIX_TRACKER.md
+.claude/
+.pytest_cache/
+CLAUDE.md
